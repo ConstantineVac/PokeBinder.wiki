@@ -1,11 +1,11 @@
-### Welcome to PokeBinder!
+# Welcome to PokeBinder!
 Are you tired of manually keeping track of your Pokémon TCG collection? Look no further! With PokeBinder, you can easily record and update your entire card collection in just minutes.
 
-### What is PokeBinder?
+# What is PokeBinder?
 PokeBinder is a Python-based app that helps you manage your Pokemon card collection by interfacing with an MS Excel file. The app uses the 7-day average price from cardmarket.com to determine the individual values of your Pokemon cards and calculates the total value of your collection.
 
-### What can you do with PokeBinder?
-PokeBinder offers the following 6 options:
+# What can you do with PokeBinder?
+##PokeBinder offers the following 6 options:
 
 Add new cards to your collection file (your binder).
 Update all card prices in your collection file.
@@ -14,8 +14,8 @@ Update only the missing prices for each card in your collection file.
 View your Top 10 most valuable cards in your collection.
 Get the total value of your entire collection.
 
-### How to use PokeBinder
-## To use PokeBinder, you will need to follow these steps:
+# How to use PokeBinder
+To use PokeBinder, you will need to follow these steps:
 
 Clone the repository to your local machine.
 Install the required dependencies (pandas, openpyxl, requests, beautifulsoup4).
