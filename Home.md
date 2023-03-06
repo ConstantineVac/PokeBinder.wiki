@@ -1,15 +1,27 @@
-Are you tired of looking up constantly every single card of your Pokémon TCG collection ? Now you can do this effortlessly with PokeBinder!
+### Welcome to PokeBinder!
+Are you tired of manually keeping track of your Pokémon TCG collection? Look no further! With PokeBinder, you can easily record and update your entire card collection in just minutes.
 
-PokeBinder is an app that helps you record and update quickly and easily your whole Card Collection in minutes.
+### What is PokeBinder?
+PokeBinder is a Python-based app that helps you manage your Pokemon card collection by interfacing with an MS Excel file. The app uses the 7-day average price from cardmarket.com to determine the individual values of your Pokemon cards and calculates the total value of your collection.
 
-With PokeBinder and a MS Excel file you can keep track of your most expensive cards and their total prices. The app uses cardmarket.com's 7-day average price for each card to determine the individual values of your Pokémon cards. 
+### What can you do with PokeBinder?
+PokeBinder offers the following 6 options:
 
-You have 6 options with the app:
+Add new cards to your collection file (your binder).
+Update all card prices in your collection file.
+Add new cards and update their prices in one step.
+Update only the missing prices for each card in your collection file.
+View your Top 10 most valuable cards in your collection.
+Get the total value of your entire collection.
 
-1. Add new card/s to your collection file (your binder).
-2. Update all prices.
-3. Do both 1 and 2.
-4. Update only missing prices for each card.
-5. View your Top10 Most Valuable cards.
-6. Get a total binder value.
+### How to use PokeBinder
+## To use PokeBinder, you will need to follow these steps:
 
+Clone the repository to your local machine.
+Install the required dependencies (pandas, openpyxl, requests, beautifulsoup4).
+Run the PokeBinder.py file.
+Choose one of the six options listed above to manage your card collection.
+Why use PokeBinder?
+PokeBinder offers a simple and convenient way to keep track of your Pokémon TCG collection. With just a few clicks, you can easily update your collection with the latest card prices and know the total value of your collection at any time. Plus, the app is completely free and open source!
+
+So what are you waiting for? Give PokeBinder a try and manage your card collection like a pro!
