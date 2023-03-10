@@ -13,7 +13,7 @@
 * The Expansion Set refers to the name of the set where the card belongs, and can be written with  spaces (e.g. "Lost Origin").
 * The Set ID is the unique identifier code for the set, which can usually be found on the bottom right corner of the card (ex. LOR).
 * The Card Version column can contain 'None' if the card does not have any special versions (such as Alt Arts, Full Arts or Oversized cards).
-* The Rarity column is currently not required, but will be added in future updates to allow users to categorize their cards based on rarity.
+* The Rarity column allows users to categorize their cards based on rarity. You either write these lines yourself (not recommended) or get them for all your cards with the app. You can also count how many for example, Secret Rares or Promos you own!
 * The Set Number shouldn't be written with leading zeros, the app will fill the missing digits, to ensure that all cards are numbered consistently with 3 digits (e.g. "001"), if your card is number 78 in a specific set, the app will fill 078 automatically.
 * The Price column will be automatically updated by the app using cardmarket.com's 7-day average price for each card.
 * The Timestamp column will be automatically updated by the app with the date and time when the Price was last updated.
