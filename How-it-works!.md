@@ -32,7 +32,6 @@ Count your different rare cards.
 ![8](https://user-images.githubusercontent.com/108877593/224420923-514d5477-9c12-4d6b-a817-56eafb83ad97.png)
 
 
-## 5.After each modification, the program will save the changes to the Excel file and print a timestamp of the modification.
+## 6.After each modification, the program will save the changes to the Excel file and print a timestamp of the modification.
 
-![Screenshot 2023-03-06 201954](https://user-images.githubusercontent.com/108877593/223197131-3d520c8d-f31f-43d2-b57c-48f3d336e779.png)
-![Screenshot 2023-03-06 201458](https://user-images.githubusercontent.com/108877593/223196945-828d7837-8426-40d0-8ddc-8f85a3e42c02.png)
+![Screenshot 2023-03-06 201458](https://user-images.githubusercontent.com/108877593/224421555-1c5522ad-b12f-4e84-8da1-c7925a52f756.png)
