@@ -24,9 +24,11 @@
 ## 5. Users Now are able to count the different rarities of their cards or get them from the site!
 
 Get Rarities from cardmarket.com
+
 ![7](https://user-images.githubusercontent.com/108877593/224420642-cea0c2cb-408f-4f5b-b615-b72d59911b20.png)
 
 Count your different rare cards.
+
 ![8](https://user-images.githubusercontent.com/108877593/224420923-514d5477-9c12-4d6b-a817-56eafb83ad97.png)
 
 
