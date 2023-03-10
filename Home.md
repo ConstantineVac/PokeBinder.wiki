@@ -7,13 +7,14 @@ PokeBinder is a Python-based app that helps you manage your Pokemon card collect
 # What can you do with PokeBinder?
 ##PokeBinder offers the following 6 options:
 
-Add new cards to your collection file (your binder).
-Update all card prices in your collection file.
-Add new cards and update their prices in one step.
-Update only the missing prices for each card in your collection file.
-View your Top 10 most valuable cards in your collection.
-Get the total value of your entire collection.
-
+1.Add new cards to your collection file (your binder).
+2.Update all card prices in your collection file.
+3.Add new cards and update their prices in one step.
+4.Update only the missing prices for each card in your collection file.
+5.View your Top 10 most valuable cards in your collection.
+6.Get the total value of your entire collection.
+7.Get Rarity for all of your cards or update them
+8.Count Rarities, get back a sum of all the different rarities of your cards in your binder.
 # How to use PokeBinder
 To use PokeBinder, you will need to follow these steps:
 
